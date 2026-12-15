@@ -2,8 +2,8 @@
 Changelog for package event_camera_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.0.2 (2026-12-15)
+------------------
 * remove dependency on ros_environment
 * remove reference to non-existing repos file
 * remove ros1 and old ros2 from workflow
